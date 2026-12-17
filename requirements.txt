@@ -1,0 +1,13 @@
+streamlit>=1.56,<2
+pandas>=2.1,<4
+altair>=5,<7
+langchain-core>=1,<2
+langchain-openai>=1,<2
+langgraph>=1,<2
+pydantic>=2,<3
+PyYAML>=6,<7
+python-dotenv>=1,<2
+ddgs>=9.16,<10
+faiss-cpu>=1.9,<2
+rank-bm25>=0.2.2,<1
+kagglehub>=0.3,<2

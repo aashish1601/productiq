@@ -1,0 +1,50 @@
+
+category: laptops
+display_name: Laptops
+
+comparison_sections:
+  Processor: [cpu]
+  Graphics: [gpu, vram]
+  RAM and storage: [ram, storage, ram_type, storage_type]
+  Display: [display_size, resolution, panel, refresh_rate, brightness, gamut]
+  Battery: [battery, charging]
+  Weight and portability: [weight]
+  Operating system: [os]
+  Connectivity and ports: [ports, wifi, bluetooth, webcam]
+  Upgradeability: [expandability, memory_upgrade, storage_upgrade, warranty]
+  Price and availability: [price, availability]
+
+groups:
+  memory: {"label":"Memory and storage","weight":0.17,"keywords":["memory","ram","storage","capacity","coding","gaming","editing"]}
+  features: {"label":"Connectivity and features","weight":0.06,"keywords":["connectivity","ports","wifi","webcam"]}
+  display: {"label":"Display","weight":0.22,"keywords":["screen","display","brightness","color","colour"]}
+  portability: {"label":"Portability","weight":0.19,"keywords":["portable","light","weight","travel"]}
+  endurance: {"label":"Battery capacity","weight":0.14,"keywords":["battery","endurance","charging"]}
+  ownership: {"label":"Ownership and upgrades","weight":0.13,"keywords":["warranty","upgrade","expand","repair"]}
+
+specifications:
+  cpu: {"label":"Processor","kind":"text","aliases":["cpu","processor"]}
+  gpu: {"label":"Graphics processor","kind":"text","aliases":["gpu","graphics","graphics processor"]}
+  vram: {"label":"Dedicated VRAM","unit":"GB","kind":"number","aliases":["vram","dedicated graphics memory"],"group":"memory","target":12,"normalization":"capped_ratio"}
+  ram: {"label":"RAM","unit":"GB","kind":"number","aliases":["ram","memory","system memory"],"group":"memory","target":32,"normalization":"capped_ratio"}
+  ram_type: {"label":"RAM technology","kind":"text","aliases":["ram type","memory type"]}
+  expandability: {"label":"Maximum supported RAM","unit":"GB","kind":"number","aliases":["maximum ram","max ram","memory expandability"],"group":"ownership","target":64,"normalization":"capped_ratio"}
+  storage: {"label":"Internal storage capacity","unit":"GB","kind":"number","aliases":["ssd","storage","ssd storage"],"group":"memory","target":1024,"normalization":"capped_ratio"}
+  storage_type: {"label":"Storage type","kind":"text","aliases":["storage type","ssd type","storage interface"]}
+  display_size: {"label":"Display size","unit":"inches","kind":"number","aliases":["display size","screen size"]}
+  resolution: {"label":"Display resolution","kind":"text","aliases":["resolution","display resolution","screen resolution"],"group":"display","pixel_target":4000000}
+  panel: {"label":"Panel","kind":"text","aliases":["panel","panel type","display type"]}
+  refresh_rate: {"label":"Native refresh rate","unit":"Hz","kind":"number","aliases":["refresh rate","native refresh rate"],"group":"display","target":144,"normalization":"capped_ratio"}
+  brightness: {"label":"Typical SDR brightness","unit":"nits","kind":"number","aliases":["typical brightness","sdr brightness","display brightness"],"group":"display","target":500,"normalization":"capped_ratio"}
+  gamut: {"label":"sRGB coverage","unit":"% sRGB","kind":"number","aliases":["color gamut","colour gamut","srgb coverage"],"group":"display","target":100,"normalization":"capped_ratio"}
+  battery: {"label":"Battery capacity","unit":"Wh","kind":"number","aliases":["battery","battery capacity"],"group":"endurance","target":80,"normalization":"capped_ratio"}
+  charging: {"label":"Adapter power","unit":"W","kind":"number","aliases":["adapter power","charging power","power adapter"]}
+  os: {"label":"Operating system","kind":"text","aliases":["operating system","os"]}
+  weight: {"label":"Weight","unit":"kg","kind":"number","aliases":["weight","laptop weight"],"group":"portability","target":1.35,"normalization":"inverse_ratio"}
+  ports: {"label":"Ports","kind":"text","aliases":["ports","i/o ports","interfaces"]}
+  wifi: {"label":"Wi-Fi","kind":"text","aliases":["wi-fi","wifi","wireless lan"],"group":"features","values":{"wifi 5":55,"wifi 6":80,"wifi 6e":90,"wifi 7":100}}
+  bluetooth: {"label":"Bluetooth","kind":"text","aliases":["bluetooth"]}
+  memory_upgrade: {"label":"Memory upgrade options","kind":"text","aliases":["memory upgrade","ram upgrade","memory slots"]}
+  storage_upgrade: {"label":"Storage upgrade options","kind":"text","aliases":["storage upgrade","storage expansion","ssd slots"]}
+  webcam: {"label":"Webcam","kind":"text","aliases":["camera","webcam"]}
+  warranty: {"label":"Warranty","unit":"years","kind":"number","aliases":["warranty","manufacturer warranty"],"group":"ownership","target":3,"normalization":"capped_ratio"}

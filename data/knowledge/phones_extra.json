@@ -1,0 +1,380 @@
+{
+  "records": [
+    {
+      "name": "Xiaomi Redmi 17C 5G",
+      "brand": "Xiaomi",
+      "model": "Redmi 17C 5G",
+      "url": "https://www.mi.com/in/product/redmi-17c-5g/specs/",
+      "record_title": "Manufacturer specifications (India)",
+      "record_source": "https://www.mi.com/in/product/redmi-17c-5g/specs/",
+      "record_snapshot": "2026-12-16",
+      "fields": {
+        "processor": {
+          "value": "MediaTek Dimensity 6300",
+          "evidence": "Manufacturer (India): processor = MediaTek Dimensity 6300"
+        },
+        "storage_type": {
+          "value": "UFS 2.2",
+          "evidence": "Manufacturer (India): storage type = UFS 2.2"
+        },
+        "display_size": {
+          "value": 6.9,
+          "evidence": "Manufacturer (India): display size = 6.9"
+        },
+        "resolution": {
+          "value": "1600 x 720",
+          "evidence": "Manufacturer (India): resolution = 1600 x 720"
+        },
+        "refresh_rate": {
+          "value": 120,
+          "evidence": "Manufacturer (India): refresh rate = 120"
+        },
+        "brightness": {
+          "value": 660,
+          "evidence": "Manufacturer (India): brightness = 660"
+        },
+        "battery": {
+          "value": 6000,
+          "evidence": "Manufacturer (India): battery = 6000"
+        },
+        "charging": {
+          "value": 33,
+          "evidence": "Manufacturer (India): charging = 33"
+        },
+        "weight": {
+          "value": 211,
+          "evidence": "Manufacturer (India): weight = 211"
+        },
+        "main_camera": {
+          "value": "50 MP",
+          "evidence": "Manufacturer (India): main camera = 50 MP"
+        },
+        "ip_rating": {
+          "value": "IP64",
+          "evidence": "Manufacturer (India): ip rating = IP64"
+        },
+        "connectivity": {
+          "value": "5G",
+          "evidence": "Manufacturer (India): connectivity = 5G"
+        }
+      },
+      "variants": [
+        [
+          4,
+          128
+        ],
+        [
+          6,
+          128
+        ]
+      ],
+      "variant_evidence": "Manufacturer listed 4 GB RAM / 128 GB storage, 6 GB RAM / 128 GB storage"
+    },
+    {
+      "name": "OPPO Find X10 Pro Max",
+      "brand": "OPPO",
+      "model": "Find X10 Pro Max",
+      "url": "https://www.oppo.com/in/smartphones/series-find-x/find-x10-pro-max/specs/",
+      "record_title": "Manufacturer specifications (India)",
+      "record_source": "https://www.oppo.com/in/smartphones/series-find-x/find-x10-pro-max/specs/",
+      "record_snapshot": "2026-12-16",
+      "fields": {
+        "processor": {
+          "value": "MediaTek Dimensity 9600 Pro",
+          "evidence": "Manufacturer (India): processor = MediaTek Dimensity 9600 Pro"
+        },
+        "storage_type": {
+          "value": "UFS 4.1",
+          "evidence": "Manufacturer (India): storage type = UFS 4.1"
+        },
+        "display_size": {
+          "value": 6.78,
+          "evidence": "Manufacturer (India): display size = 6.78"
+        },
+        "resolution": {
+          "value": "2772 x 1272",
+          "evidence": "Manufacturer (India): resolution = 2772 x 1272"
+        },
+        "panel": {
+          "value": "AMOLED",
+          "evidence": "Manufacturer (India): panel = AMOLED"
+        },
+        "refresh_rate": {
+          "value": 144,
+          "evidence": "Manufacturer (India): refresh rate = 144"
+        },
+        "brightness": {
+          "value": 800,
+          "evidence": "Manufacturer (India): brightness = 800"
+        },
+        "battery": {
+          "value": 8000,
+          "evidence": "Manufacturer (India): battery = 8000"
+        },
+        "charging": {
+          "value": 80,
+          "evidence": "Manufacturer (India): charging = 80"
+        },
+        "wireless_charging": {
+          "value": 50,
+          "evidence": "Manufacturer (India): wireless charging = 50"
+        }
+      },
+      "variants": [
+        [
+          12,
+          512
+        ]
+      ],
+      "variant_evidence": "Manufacturer listed 12 GB RAM / 512 GB storage"
+    },
+    {
+      "name": "OPPO Find X10",
+      "brand": "OPPO",
+      "model": "Find X10",
+      "url": "https://www.oppo.com/en/smartphones/series-find-x/find-x10/specs/",
+      "record_title": "Manufacturer specifications (Global)",
+      "record_source": "https://www.oppo.com/en/smartphones/series-find-x/find-x10/specs/",
+      "record_snapshot": "2026-12-16",
+      "fields": {
+        "processor": {
+          "value": "MediaTek Dimensity 9600M",
+          "evidence": "Manufacturer (Global): processor = MediaTek Dimensity 9600M"
+        },
+        "storage_type": {
+          "value": "UFS 4.1",
+          "evidence": "Manufacturer (Global): storage type = UFS 4.1"
+        },
+        "display_size": {
+          "value": 6.59,
+          "evidence": "Manufacturer (Global): display size = 6.59"
+        },
+        "resolution": {
+          "value": "2768 x 1272",
+          "evidence": "Manufacturer (Global): resolution = 2768 x 1272"
+        },
+        "refresh_rate": {
+          "value": 144,
+          "evidence": "Manufacturer (Global): refresh rate = 144"
+        },
+        "battery": {
+          "value": 8000,
+          "evidence": "Manufacturer (Global): battery = 8000"
+        },
+        "charging": {
+          "value": 80,
+          "evidence": "Manufacturer (Global): charging = 80"
+        },
+        "wireless_charging": {
+          "value": 50,
+          "evidence": "Manufacturer (Global): wireless charging = 50"
+        },
+        "weight": {
+          "value": 216,
+          "evidence": "Manufacturer (Global): weight = 216"
+        }
+      },
+      "variants": [
+        [
+          12,
+          256
+        ],
+        [
+          12,
+          512
+        ]
+      ],
+      "variant_evidence": "Manufacturer listed 12 GB RAM / 256 GB storage, 12 GB RAM / 512 GB storage"
+    },
+    {
+      "name": "Vivo V80",
+      "brand": "Vivo",
+      "model": "V80",
+      "url": "https://www.vivo.com/in/product/productSpecification?id=840",
+      "record_title": "Manufacturer specifications (India)",
+      "record_source": "https://www.vivo.com/in/product/productSpecification?id=840",
+      "record_snapshot": "2026-12-16",
+      "fields": {
+        "processor": {
+          "value": "Snapdragon 7 Gen 4",
+          "evidence": "Manufacturer (India): processor = Snapdragon 7 Gen 4"
+        },
+        "storage_type": {
+          "value": "UFS 3.1",
+          "evidence": "Manufacturer (India): storage type = UFS 3.1"
+        },
+        "display_size": {
+          "value": 6.59,
+          "evidence": "Manufacturer (India): display size = 6.59"
+        },
+        "resolution": {
+          "value": "2750 x 1260",
+          "evidence": "Manufacturer (India): resolution = 2750 x 1260"
+        },
+        "panel": {
+          "value": "AMOLED",
+          "evidence": "Manufacturer (India): panel = AMOLED"
+        },
+        "refresh_rate": {
+          "value": 144,
+          "evidence": "Manufacturer (India): refresh rate = 144"
+        },
+        "battery": {
+          "value": 7200,
+          "evidence": "Manufacturer (India): battery = 7200"
+        },
+        "charging": {
+          "value": 90,
+          "evidence": "Manufacturer (India): charging = 90"
+        },
+        "ip_rating": {
+          "value": "IP69",
+          "evidence": "Manufacturer (India): ip rating = IP69"
+        },
+        "os": {
+          "value": "OriginOS 7 / Android 17",
+          "evidence": "Manufacturer (India): os = OriginOS 7 / Android 17"
+        }
+      },
+      "variants": [
+        [
+          8,
+          128
+        ]
+      ],
+      "variant_evidence": "Manufacturer listed 8 GB RAM / 128 GB storage"
+    },
+    {
+      "name": "Samsung Galaxy F70 5G",
+      "brand": "Samsung",
+      "model": "Galaxy F70 5G",
+      "url": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70-5g-bold-black-128gb-sm-e176ezkains/",
+      "record_title": "Manufacturer specifications (India)",
+      "record_source": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70-5g-bold-black-128gb-sm-e176ezkains/",
+      "record_snapshot": "2026-12-16",
+      "fields": {
+        "display_size": {
+          "value": 6.66,
+          "evidence": "Manufacturer (India): display size = 6.66"
+        },
+        "resolution": {
+          "value": "1080 x 2340",
+          "evidence": "Manufacturer (India): resolution = 1080 x 2340"
+        },
+        "panel": {
+          "value": "Super AMOLED",
+          "evidence": "Manufacturer (India): panel = Super AMOLED"
+        },
+        "refresh_rate": {
+          "value": 90,
+          "evidence": "Manufacturer (India): refresh rate = 90"
+        },
+        "battery": {
+          "value": 5000,
+          "evidence": "Manufacturer (India): battery = 5000"
+        },
+        "charging": {
+          "value": 25,
+          "evidence": "Manufacturer (India): charging = 25"
+        },
+        "weight": {
+          "value": 192,
+          "evidence": "Manufacturer (India): weight = 192"
+        },
+        "cameras": {
+          "value": "50 MP + 5 MP + 2 MP",
+          "evidence": "Manufacturer (India): cameras = 50 MP + 5 MP + 2 MP"
+        },
+        "ois": {
+          "value": "Yes",
+          "evidence": "Manufacturer (India): ois = Yes"
+        },
+        "video": {
+          "value": "1080p at 30 fps",
+          "evidence": "Manufacturer (India): video = 1080p at 30 fps"
+        },
+        "connectivity": {
+          "value": "5G",
+          "evidence": "Manufacturer (India): connectivity = 5G"
+        }
+      },
+      "variants": [
+        [
+          4,
+          128
+        ]
+      ],
+      "variant_evidence": "Manufacturer listed 4 GB RAM / 128 GB storage"
+    },
+    {
+      "name": "OPPO F35 5G",
+      "brand": "OPPO",
+      "model": "F35 5G",
+      "url": "https://www.oppo.com/in/smartphones/series-f/f35-5g/specs/",
+      "record_title": "Manufacturer specifications (India)",
+      "record_source": "https://www.oppo.com/in/smartphones/series-f/f35-5g/specs/",
+      "record_snapshot": "2026-12-16",
+      "fields": {
+        "processor": {
+          "value": "MediaTek Dimensity 6360 MAX",
+          "evidence": "Manufacturer (India): processor = MediaTek Dimensity 6360 MAX"
+        },
+        "storage_type": {
+          "value": "UFS 2.2",
+          "evidence": "Manufacturer (India): storage type = UFS 2.2"
+        },
+        "display_size": {
+          "value": 6.57,
+          "evidence": "Manufacturer (India): display size = 6.57"
+        },
+        "resolution": {
+          "value": "2372 x 1080",
+          "evidence": "Manufacturer (India): resolution = 2372 x 1080"
+        },
+        "panel": {
+          "value": "AMOLED",
+          "evidence": "Manufacturer (India): panel = AMOLED"
+        },
+        "refresh_rate": {
+          "value": 120,
+          "evidence": "Manufacturer (India): refresh rate = 120"
+        },
+        "brightness": {
+          "value": 800,
+          "evidence": "Manufacturer (India): brightness = 800"
+        },
+        "battery": {
+          "value": 8000,
+          "evidence": "Manufacturer (India): battery = 8000"
+        },
+        "charging": {
+          "value": 80,
+          "evidence": "Manufacturer (India): charging = 80"
+        },
+        "weight": {
+          "value": 205,
+          "evidence": "Manufacturer (India): weight = 205"
+        },
+        "cameras": {
+          "value": "50 MP + 2 MP",
+          "evidence": "Manufacturer (India): cameras = 50 MP + 2 MP"
+        },
+        "wifi": {
+          "value": "Wi-Fi 5",
+          "evidence": "Manufacturer (India): wifi = Wi-Fi 5"
+        }
+      },
+      "variants": [
+        [
+          6,
+          128
+        ],
+        [
+          8,
+          128
+        ]
+      ],
+      "variant_evidence": "Manufacturer listed 6 GB RAM / 128 GB storage, 8 GB RAM / 128 GB storage"
+    }
+  ]
+}

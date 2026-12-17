@@ -1,0 +1,250 @@
+{
+  "Samsung Galaxy S24 Ultra": {
+    "url": "https://www.samsung.com/in/business/smartphones/galaxy-s/galaxy-s24-ultra-sm-s928bzkcw01/",
+    "snapshot": "2026-12-16",
+    "fields": {
+      "resolution": {
+        "value": "3120 x 1440",
+        "evidence": "Manufacturer display resolution: 3120 x 1440"
+      },
+      "refresh_rate": {
+        "value": 120,
+        "evidence": "Manufacturer maximum display refresh: 120 Hz"
+      },
+      "weight": {
+        "value": 232,
+        "evidence": "Manufacturer's listed model weight: 232 g"
+      }
+    }
+  },
+  "OnePlus 11R": {
+    "url": "https://www.oneplus.in/11r",
+    "snapshot": "2026-12-16",
+    "fields": {
+      "refresh_rate": {
+        "value": 120,
+        "evidence": "Manufacturer adaptive display refresh: 40–120 Hz"
+      }
+    }
+  },
+  "Apple iPhone 15": {
+    "url": "https://support.apple.com/en-in/111831",
+    "snapshot": "2026-12-16",
+    "fields": {
+      "resolution": {
+        "value": "2556 x 1179",
+        "evidence": "Manufacturer display resolution: 2556 x 1179 pixels"
+      },
+      "weight": {
+        "value": 171,
+        "evidence": "Manufacturer listed weight: 171 g"
+      },
+      "ois": {
+        "value": "Yes",
+        "evidence": "Manufacturer lists sensor-shift optical image stabilization"
+      }
+    }
+  },
+  "OnePlus 15": {
+    "url": "https://www.oneplus.in/launch/oneplus-15",
+    "snapshot": "2026-12-16",
+    "fields": {
+      "battery": {
+        "value": 7300,
+        "evidence": "Typical capacity: 7300 mAh"
+      },
+      "charging": {
+        "value": 120,
+        "evidence": "Maximum wired charging: 120 W"
+      },
+      "wireless_charging": {
+        "value": 50,
+        "evidence": "Maximum wireless charging: 50 W"
+      },
+      "ois": {
+        "value": "Yes",
+        "evidence": "Main camera has optical stabilization"
+      },
+      "refresh_rate": {
+        "value": 165,
+        "evidence": "Adaptive 1–120 Hz, up to 165 Hz when gaming"
+      },
+      "main_camera": {
+        "value": "50 MP",
+        "evidence": "50 MP main camera"
+      }
+    }
+  },
+  "OnePlus 15R": {
+    "url": "https://www.oneplus.in/launch/oneplus-15r",
+    "snapshot": "2026-12-16",
+    "fields": {
+      "battery": {
+        "value": 7400,
+        "evidence": "Typical capacity: 7400 mAh"
+      },
+      "charging": {
+        "value": 80,
+        "evidence": "Maximum wired charging: 80 W"
+      },
+      "ois": {
+        "value": "Yes",
+        "evidence": "Main camera has optical stabilization"
+      },
+      "refresh_rate": {
+        "value": 165,
+        "evidence": "Up to 165 Hz in supported apps"
+      }
+    }
+  },
+  "Apple iPhone 17": {
+    "url": "https://www.apple.com/in/iphone-17/specs/",
+    "snapshot": "2026-12-16",
+    "storage_capacities": [
+      256,
+      512
+    ],
+    "fields": {
+      "cameras": {
+        "value": "48 MP main + 48 MP ultrawide",
+        "evidence": "Manufacturer describes two rear camera modules."
+      },
+      "main_camera": {
+        "value": "48 MP",
+        "evidence": "Manufacturer main camera: 48 MP."
+      },
+      "ultrawide_camera": {
+        "value": "48 MP",
+        "evidence": "Manufacturer ultrawide camera: 48 MP."
+      },
+      "telephoto_camera": {
+        "value": "2x optical-quality crop",
+        "evidence": "Manufacturer lists 2x optical-quality crop of main sensor."
+      },
+      "telephoto_lens": {
+        "value": "No",
+        "evidence": "The dual camera system has main and ultrawide lenses, with 2x crop from the main sensor."
+      },
+      "ois": {
+        "value": "Yes",
+        "evidence": "Optical sensor-shift stabilization on main camera."
+      },
+      "video_4k_fps": {
+        "value": 60,
+        "evidence": "Rear 4K Dolby Vision video up to 60 fps."
+      },
+      "video": {
+        "value": "4K Dolby Vision up to 60 fps",
+        "evidence": "Rear camera supports 4K Dolby Vision at up to 60 fps."
+      },
+      "pro_video": {
+        "value": "No",
+        "evidence": "Apple comparison identifies professional photo and video formats as Pro-only.",
+        "source_url": "https://www.apple.com/in/iphone-17/"
+      }
+    }
+  },
+  "Apple iPhone 17 Pro": {
+    "url": "https://support.apple.com/en-in/125090",
+    "snapshot": "2026-12-16",
+    "storage_capacities": [
+      256,
+      512,
+      1024
+    ],
+    "fields": {
+      "cameras": {
+        "value": "48 MP main + 48 MP ultrawide + 48 MP telephoto",
+        "evidence": "Manufacturer lists three rear camera modules."
+      },
+      "main_camera": {
+        "value": "48 MP",
+        "evidence": "Manufacturer main camera: 48 MP."
+      },
+      "ultrawide_camera": {
+        "value": "48 MP",
+        "evidence": "Manufacturer ultrawide camera: 48 MP."
+      },
+      "telephoto_camera": {
+        "value": "48 MP, 4x native / 8x optical-quality crop",
+        "evidence": "Physical telephoto is 100 mm (4x); supports 8x optical-quality crop."
+      },
+      "telephoto_lens": {
+        "value": "Yes",
+        "evidence": "Manufacturer lists a 48 MP dedicated telephoto module."
+      },
+      "optical_zoom": {
+        "value": 4,
+        "evidence": "Dedicated 100 mm telephoto lens provides 4x native optical zoom."
+      },
+      "ois": {
+        "value": "Yes",
+        "evidence": "Optical sensor-shift stabilization on main and telephoto cameras."
+      },
+      "video_4k_fps": {
+        "value": 120,
+        "evidence": "Rear main camera records Dolby Vision 4K up to 120 fps."
+      },
+      "video": {
+        "value": "4K Dolby Vision up to 120 fps; ProRes/RAW and Log",
+        "evidence": "Manufacturer lists 4K120 on main camera, ProRes RAW and Apple Log 2; ProRes 4K120 requires external recording."
+      },
+      "pro_video": {
+        "value": "Yes",
+        "evidence": "Manufacturer supports ProRes, ProRes RAW and Apple Log 2."
+      }
+    }
+  },
+  "Apple iPhone 17 Pro Max": {
+    "url": "https://support.apple.com/en-in/125091",
+    "snapshot": "2026-12-16",
+    "storage_capacities": [
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "fields": {
+      "cameras": {
+        "value": "48 MP main + 48 MP ultrawide + 48 MP telephoto",
+        "evidence": "Manufacturer lists three rear camera modules."
+      },
+      "main_camera": {
+        "value": "48 MP",
+        "evidence": "Manufacturer main camera: 48 MP."
+      },
+      "ultrawide_camera": {
+        "value": "48 MP",
+        "evidence": "Manufacturer ultrawide camera: 48 MP."
+      },
+      "telephoto_camera": {
+        "value": "48 MP, 4x native / 8x optical-quality crop",
+        "evidence": "Physical telephoto is 100 mm (4x); supports 8x optical-quality crop."
+      },
+      "telephoto_lens": {
+        "value": "Yes",
+        "evidence": "Manufacturer lists a 48 MP dedicated telephoto module."
+      },
+      "optical_zoom": {
+        "value": 4,
+        "evidence": "Dedicated 100 mm telephoto lens provides 4x native optical zoom."
+      },
+      "ois": {
+        "value": "Yes",
+        "evidence": "Optical sensor-shift stabilization on main and telephoto cameras."
+      },
+      "video_4k_fps": {
+        "value": 120,
+        "evidence": "Rear main camera records Dolby Vision 4K up to 120 fps."
+      },
+      "video": {
+        "value": "4K Dolby Vision up to 120 fps; ProRes/RAW and Log",
+        "evidence": "Manufacturer lists 4K120 on main camera, ProRes RAW and Apple Log 2; ProRes 4K120 requires external recording."
+      },
+      "pro_video": {
+        "value": "Yes",
+        "evidence": "Manufacturer supports ProRes, ProRes RAW and Apple Log 2."
+      }
+    }
+  }
+}

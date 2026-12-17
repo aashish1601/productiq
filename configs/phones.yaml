@@ -1,0 +1,64 @@
+
+category: smartphones
+display_name: Smartphones
+
+comparison_sections:
+  Processor and performance: [processor, gpu, cooling]
+  RAM and storage: [ram, storage, ram_options, storage_options, ram_type, storage_type]
+  Display: [display_size, resolution, panel, refresh_rate, brightness]
+  Rear and front cameras: [cameras, main_camera, ultrawide_camera, telephoto_camera, front_camera, ois, optical_zoom, telephoto_lens]
+  Video recording: [video, video_4k_fps, pro_video, front_video]
+  Battery and charging: [battery, charging, wireless_charging]
+  Operating system and software support: [os, support]
+  Build and durability: [build, ip_rating, weight]
+  Connectivity: [connectivity, wifi, bluetooth]
+  Price and availability: [price, availability]
+
+groups:
+  memory: {"label":"Memory and storage","weight":0.14,"keywords":["memory","ram","storage","capacity","gaming","multitasking"]}
+  display: {"label":"Display","weight":0.17,"keywords":["screen","display","brightness","scrolling","gaming"]}
+  imaging: {"label":"Camera features","weight":0.16,"minimum_shared":2,"keywords":["camera","photo","video","zoom","vlog","filming","content creat"]}
+  endurance: {"label":"Battery capacity and charging","weight":0.22,"keywords":["endurance","battery","charging"]}
+  longevity: {"label":"Software and updates","weight":0.09,"keywords":["updates","support","software"]}
+  durability: {"label":"Build and durability","weight":0.05,"keywords":["durable","water","rugged"]}
+  features: {"label":"Connectivity and features","weight":0.04,"keywords":["connectivity","wifi","wireless"]}
+  portability: {"label":"Portability","weight":0.08,"keywords":["light","weight","pocket"]}
+
+specifications:
+  processor: {"label":"Processor","kind":"text","aliases":["processor","chipset","soc"]}
+  gpu: {"label":"Graphics processor","kind":"text","aliases":["gpu","graphics processor"]}
+  cooling: {"label":"Cooling system","kind":"text","aliases":["cooling system","cooling technology"]}
+  ram: {"label":"Physical RAM","unit":"GB","kind":"number","aliases":["ram","physical ram","memory"],"group":"memory","target":16,"normalization":"capped_ratio"}
+  storage: {"label":"Internal storage","unit":"GB","kind":"number","aliases":["storage","internal storage","rom"],"group":"memory","target":512,"normalization":"capped_ratio"}
+  ram_options: {"label":"Listed RAM options","kind":"text","aliases":["available RAM options"]}
+  storage_options: {"label":"Listed storage options","kind":"text","aliases":["available storage options"]}
+  storage_type: {"label":"Storage type","kind":"text","aliases":["storage type","storage technology"]}
+  ram_type: {"label":"RAM technology","kind":"text","aliases":["ram type","memory type"]}
+  display_size: {"label":"Display size","unit":"inches","kind":"number","aliases":["display size","screen size"]}
+  resolution: {"label":"Display resolution","kind":"text","aliases":["display resolution","screen resolution","resolution"],"group":"display","pixel_target":4000000}
+  panel: {"label":"Panel","kind":"text","aliases":["panel","display type","screen type"]}
+  refresh_rate: {"label":"Maximum native refresh rate","unit":"Hz","kind":"number","aliases":["native refresh rate","refresh rate","display refresh rate"],"group":"display","target":120,"normalization":"capped_ratio"}
+  brightness: {"label":"Typical SDR brightness","unit":"nits","kind":"number","aliases":["typical brightness","sdr brightness"],"group":"display","target":800,"normalization":"capped_ratio"}
+  cameras: {"label":"Camera configuration","kind":"text","aliases":["camera configuration","rear camera","camera"]}
+  main_camera: {"label":"Main camera","kind":"text","aliases":["main camera","wide camera","primary camera"]}
+  ultrawide_camera: {"label":"Ultrawide camera","kind":"text","aliases":["ultrawide camera","ultra wide camera","ultra-wide camera"]}
+  telephoto_camera: {"label":"Telephoto capability","kind":"text","aliases":["telephoto camera","telephoto capability","telephoto"]}
+  front_camera: {"label":"Front camera","kind":"text","aliases":["front camera","selfie camera"]}
+  front_video: {"label":"Front camera video","kind":"text","aliases":["front camera video","selfie video"]}
+  os: {"label":"Operating system","kind":"text","aliases":["operating system","os"]}
+  ois: {"label":"Optical image stabilization","kind":"text","aliases":["optical image stabilization","ois"],"group":"imaging","values":{"yes":100,"no":0}}
+  optical_zoom: {"label":"Optical zoom","unit":"x","kind":"number","aliases":["optical zoom"],"group":"imaging","target":5,"normalization":"capped_ratio"}
+  telephoto_lens: {"label":"Dedicated telephoto lens","kind":"text","aliases":["dedicated telephoto lens","physical telephoto lens"],"group":"imaging","values":{"yes":100,"no":0}}
+  video_4k_fps: {"label":"Maximum rear 4K recording frame rate","unit":"fps","kind":"number","aliases":["maximum rear 4k recording frame rate","rear 4k video frame rate","max rear 4k fps"],"group":"imaging","target":120,"normalization":"capped_ratio"}
+  pro_video: {"label":"Professional Log or RAW/ProRes video","kind":"text","aliases":["professional log or raw/prores video","professional video recording formats"],"group":"imaging","values":{"yes":100,"no":0}}
+  video: {"label":"Video recording modes","kind":"text","aliases":["video recording","video resolution"]}
+  battery: {"label":"Battery capacity","unit":"mAh","kind":"number","aliases":["battery capacity","battery"],"group":"endurance","target":6000,"normalization":"capped_ratio"}
+  charging: {"label":"Wired charging power","unit":"W","kind":"number","aliases":["wired charging","wired charging power","charging power"],"group":"endurance","target":80,"normalization":"capped_ratio"}
+  wireless_charging: {"label":"Wireless charging power","unit":"W","kind":"number","aliases":["wireless charging","wireless charging power"],"group":"endurance","target":30,"normalization":"capped_ratio"}
+  ip_rating: {"label":"Ingress protection","kind":"text","pattern":"IP[5-6][0-9]K?","aliases":["ip rating","ingress protection","water resistance"],"group":"durability","values":{"ip54":35,"ip55":45,"ip65":55,"ip67":80,"ip68":100,"ip69":100,"ip69k":100}}
+  support: {"label":"Promised software support","unit":"years","kind":"number","aliases":["software support","os support","software update support"],"group":"longevity","target":7,"normalization":"capped_ratio"}
+  weight: {"label":"Weight","unit":"g","kind":"number","aliases":["weight","phone weight"],"group":"portability","target":175,"normalization":"inverse_ratio"}
+  build: {"label":"Build materials","kind":"text","aliases":["build materials","body material","frame material"]}
+  connectivity: {"label":"Connectivity","kind":"text","aliases":["connectivity","network","wireless connectivity"]}
+  wifi: {"label":"Wi-Fi","kind":"text","aliases":["wi-fi","wifi","wireless lan"],"group":"features","values":{"wifi 5":55,"wifi 6":80,"wifi 6e":90,"wifi 7":100}}
+  bluetooth: {"label":"Bluetooth","kind":"text","aliases":["bluetooth"]}

@@ -1,0 +1,111 @@
+# Discovery seeds are URLs only. Specifications, options, and prices are read from the pages.
+Apple iPhone 15:
+  aliases: [iPhone 15]
+  manufacturer: https://support.apple.com/en-in/111831
+  category: phones
+  specs:
+    front_camera: 12 MP TrueDepth camera
+    bluetooth: Bluetooth 5.3
+  listings:
+    - https://www.croma.com/apple-iphone-15-128gb-black-/p/300652
+    - https://www.reliancedigital.in/product/apple-iphone-15-128gb-black-lmiqm4-7533780
+Apple iPhone 16:
+  aliases: [iPhone 16]
+  manufacturer: https://support.apple.com/en-in/121029
+  category: phones
+  specs:
+    front_camera: 12 MP TrueDepth camera
+    bluetooth: Bluetooth 5.3
+  listings:
+    - https://www.croma.com/apple-iphone-16-128gb-ultramarine-/p/324491
+    - https://www.reliancedigital.in/product/apple-iphone-16-128-gb-black-m0xrrm-8590265
+Apple iPhone 16 Pro:
+  aliases: [iPhone 16 Pro]
+  manufacturer: https://support.apple.com/en-in/121031
+Samsung Galaxy S24 Ultra:
+  aliases: [S24 Ultra, S24U, Samsung S24 Ultra, Galaxy S24 Ultra, Galaxy S24U]
+  manufacturer: https://www.samsung.com/in/business/smartphones/galaxy-s/galaxy-s24-ultra-sm-s928bzycins/
+  listings:
+    - https://www.croma.com/samsung-galaxy-s24-ultra-5g-12gb-ram-256gb-titanium-black/p/303840
+    - https://www.poorvika.com/samsung-galaxy-s24-ultra-5g-titanium-gray-256gb-12gb-ram/p
+Samsung Galaxy S25 Ultra:
+  aliases: [S25 Ultra, S25U, Samsung S25 Ultra, Galaxy S25 Ultra, Galaxy S25U]
+  manufacturer: https://www.samsung.com/in/business/smartphones/galaxy-s/galaxy-s25-ultra-sm-s938bzsbins/
+  listings:
+    - https://www.croma.com/samsung-galaxy-s25-ultra-5g-12gb-ram-256gb-titanium-gray-/p/313337
+    - https://www.poorvika.com/samsung-galaxy-s25-ultra-5g-titanium-gray-256gb-12gb-ram/p
+    - https://www.flipkart.com/samsung-galaxy-s25-ultra-5g-titanium-whitesilver-256-gb/p/itm9beb2f2beaa5e
+Apple MacBook Air M4:
+  aliases: [MacBook Air M4, Apple MacBook Air M4 13-inch, MacBook Air M4 13-inch]
+  manufacturer: https://support.apple.com/en-in/122209
+  category: laptops
+  specs:
+    cpu: Apple M4, 10-core CPU
+    gpu: Apple M4, 8-core or 10-core GPU
+    storage_type: SSD
+    display_size: 13.6
+    resolution: 2560x1664
+    panel: IPS
+    brightness: 500
+    battery: 53.8
+    weight: 1.24
+    os: macOS
+    ports: Two Thunderbolt 4 (USB-C), MagSafe 3, 3.5 mm headphone jack
+    wifi: Wi-Fi 6E
+    bluetooth: Bluetooth 5.3
+  variant: 13-inch M4 model. Specify 15-inch if you want the larger display.
+Apple MacBook Air M4 15-inch:
+  aliases: [MacBook Air M4 15-inch, MacBook Air 15-inch M4, Apple MacBook Air M4 2025 15]
+  manufacturer: https://support.apple.com/en-in/122210
+  category: laptops
+  specs:
+    cpu: Apple M4, 10-core CPU
+    gpu: Apple M4, 10-core GPU
+    storage_type: SSD
+    display_size: 15.3
+    resolution: 2880x1864
+    panel: IPS
+    brightness: 500
+    battery: 66.5
+    weight: 1.51
+    os: macOS
+    ports: Two Thunderbolt 4 (USB-C), MagSafe 3, 3.5 mm headphone jack
+    wifi: Wi-Fi 6E
+    bluetooth: Bluetooth 5.3
+  variant: 15-inch M4 model.
+
+OnePlus 11R:
+  aliases: [OnePlus 11R 5G]
+  manufacturer: https://www.oneplus.in/11r/specs
+
+# Manufacturer source seeds for the supplemental model records.
+Xiaomi Redmi 17C 5G:
+  manufacturer: https://www.mi.com/in/product/redmi-17c-5g/specs/
+  aliases:
+  - Redmi 17C 5G
+  - Redmi 17C5G
+OPPO Find X10 Pro Max:
+  manufacturer: https://www.oppo.com/in/smartphones/series-find-x/find-x10-pro-max/specs/
+OPPO Find X10:
+  manufacturer: https://www.oppo.com/en/smartphones/series-find-x/find-x10/specs/
+Vivo V80:
+  manufacturer: https://www.vivo.com/in/product/productSpecification?id=840
+Samsung Galaxy F70 5G:
+  manufacturer: https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70-5g-bold-black-128gb-sm-e176ezkains/
+OPPO F35 5G:
+  manufacturer: https://www.oppo.com/in/smartphones/series-f/f35-5g/specs/
+OnePlus 15:
+  manufacturer: https://www.oneplus.in/launch/oneplus-15
+OnePlus 15R:
+  manufacturer: https://www.oneplus.in/launch/oneplus-15r
+
+# Current iPhone manufacturer technical specifications.
+Apple iPhone 17:
+  aliases: [iPhone 17]
+  manufacturer: https://www.apple.com/in/iphone-17/specs/
+Apple iPhone 17 Pro:
+  aliases: [iPhone 17 Pro]
+  manufacturer: https://support.apple.com/en-in/125090
+Apple iPhone 17 Pro Max:
+  aliases: [iPhone 17 Pro Max]
+  manufacturer: https://support.apple.com/en-in/125091

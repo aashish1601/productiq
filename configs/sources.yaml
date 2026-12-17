@@ -1,0 +1,30 @@
+# Public manufacturer and Indian retailer hosts eligible for automatic page retrieval.
+# Subdomains are matched on DNS label boundaries. HTTP redirects are not followed.
+domains:
+  - apple.com
+  - samsung.com
+  - oneplus.in
+  - oneplus.com
+  - store.google.com
+  - support.google.com
+  - motorola.in
+  - mi.com
+  - realme.com
+  - vivo.com
+  - oppo.com
+  - nothing.tech
+  - iqoo.com
+  - lenovo.com
+  - dell.com
+  - hp.com
+  - asus.com
+  - acer.com
+  - msi.com
+  - lg.com
+  - sony.co.in
+  - amazon.in
+  - flipkart.com
+  - croma.com
+  - reliancedigital.in
+  - vijaysales.com
+  - poorvika.com
